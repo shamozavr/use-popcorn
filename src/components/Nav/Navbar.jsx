@@ -1,5 +1,5 @@
 import Search from "./Search";
-import NumResults from "./Numresults";
+import NumResults from "../Numresults";
 
 function Navbar() {
   return (
