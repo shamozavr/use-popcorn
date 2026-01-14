@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function Movie() {
+export function WatchedItem() {
   return (
     <li>
       <img
@@ -10,8 +10,16 @@ export default function Movie() {
       <h3>movie.Title</h3>
       <div>
         <p>
-          <span>🗓</span>
-          <span>2007</span>
+          <span>⭐️</span>
+          <span>6</span>
+        </p>
+        <p>
+          <span>🌟</span>
+          <span>8</span>
+        </p>
+        <p>
+          <span>⏳</span>
+          <span>34 min</span>
         </p>
       </div>
     </li>

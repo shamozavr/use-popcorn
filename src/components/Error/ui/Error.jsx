@@ -1,9 +1,9 @@
 import React from "react";
 
-export default function Error() {
+export function Error({ msg }) {
   return (
     <p className="error">
-      <span>⛔️</span> error
+      <span>⛔️</span> {msg}
     </p>
   );
 }
